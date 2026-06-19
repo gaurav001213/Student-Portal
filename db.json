@@ -1,0 +1,45 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "React Basics",
+      "description": "Learn React from scratch",
+      "instructor": "John",
+      "duration": "10 Hours"
+    },
+    {
+      "id": 2,
+      "title": "Java Programming",
+      "description": "Core Java Concepts",
+      "instructor": "Smith",
+      "duration": "15 Hours"
+    }
+  ],
+
+  "quiz": [
+    {
+      "id": 1,
+      "courseId": 1,
+      "question": "What is React?",
+      "options": [
+        "Library",
+        "Framework",
+        "Language",
+        "Database"
+      ],
+      "answer": "Library"
+    }
+  ]
+  
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin",
+      "email": "admin@gmail.com",
+      "password": "12345"
+    }
+  ]
+
+  
+  
+}
